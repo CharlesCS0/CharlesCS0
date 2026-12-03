@@ -6,9 +6,3 @@
 - Windows Sandbox (.wsb configurations)
 - Networking labs - Cisco Packet Tracer 9.0 & GNS3
 - Visual Studio Code
-
-## Interests
-- Cybersecurity
-- Networking
-- Automation
-- Artificial intelligence (AI)/Machine learning (ML)
